@@ -1,6 +1,7 @@
 # Job Queue
 
-Distributed background job processing system. Take-home assignment.
+Distributed background job processing system.
+By: Sol Ze
 
 **Stack:** Python 3.13 · FastAPI · asyncpg · Postgres 16 · Docker Compose · structlog
 
