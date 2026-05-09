@@ -2,7 +2,7 @@
 
 ## Tools I Used
 
-- **Perplexity Computer** (Claude Sonnet 4.6 + Opus 4.7) — step-by-step coaching pair.
+- Claude Opus 4.7 and Sonnet 4.6.
 - **VS Code** built-in editor, no inline Copilot — I wanted to read every line before saving.
 
 ## What Helped Most
@@ -19,6 +19,6 @@
 
 ## What AI Struggled With
 
-- **Matching brief vocabulary literally.** It defaulted to `kind` instead of `type`, and `running`/`succeeded` instead of `processing`/`completed`. I had to force renames at every external boundary. AI optimizes for "Pythonic" or "common"; the brief is the spec.
+- **Matching requirements literally.** It defaulted to `kind` instead of `type`, and `running`/`succeeded` instead of `processing`/`completed`. I had to force renames at every external boundary. AI optimizes for "Pythonic" or "common"; the brief is the spec.
 
 - Trust requires verification. I couldn't take any output at face value — every step I ran the API from Postman, queried the DB in DBeaver, killed workers mid-batch, and watched the logs to confirm behavior actually matched what the AI claimed it built. Several of the bugs above only surfaced because I tested instead of trusting.
